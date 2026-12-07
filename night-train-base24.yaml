@@ -1,0 +1,29 @@
+system: "base24"
+name: "Night Train"
+author: "Saman Shirdel (itscallssh)"
+variant: "dark"
+palette:
+  base00: "#10132a" # Night Run
+  base01: "#181b36" # Carriage Blue
+  base02: "#272b50" # Window Glass
+  base03: "#8790ab" # Valley Mist
+  base04: "#b7ad9b" # Letter Paper
+  base05: "#e9e0cf" # Linen
+  base06: "#f1e9da" # Pillow
+  base07: "#fbf5ea" # Morning
+  base08: "#ea8579" # Velvet
+  base09: "#eea06b" # Firebox
+  base0A: "#f4d595" # Window Gold
+  base0B: "#a7c79a" # Pine
+  base0C: "#86ccd0" # Lake
+  base0D: "#91abe6" # Blue Hour
+  base0E: "#dba1c3" # Dining Rose
+  base0F: "#a86f50" # Mahogany
+  base10: "#0b0d1f" # Tunnel
+  base11: "#070816" # Midnight Line
+  base12: "#f4a59a" # Velvet, lit
+  base13: "#f9e4b4" # Window Gold, lit
+  base14: "#c4dcb7" # Pine, lit
+  base15: "#a9dfe1" # Lake, lit
+  base16: "#b4c7ef" # Blue Hour, lit
+  base17: "#ebc0d8" # Dining Rose, lit

@@ -1,0 +1,60 @@
+/**
+ * @name Night Train
+ * @description One overnight journey: night-blue carriages, linen text, lamp-brass accent.
+ * @author itscallssh
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-midnight {
+  --night-train-bg: #10132a; --night-train-bg-dark: #0b0d1f; --night-train-bg-darker: #070816; --night-train-bg-light: #181b36;
+  --night-train-sel: #272b50; --night-train-muted: #8790ab; --night-train-fg: #e9e0cf; --night-train-fg-bright: #fbf5ea;
+  --night-train-brass: #f3c97a; --night-train-lake: #86ccd0; --night-train-red: #ea8579; --night-train-green: #a7c79a;
+
+  --background-primary: var(--night-train-bg);
+  --background-secondary: var(--night-train-bg-dark);
+  --background-secondary-alt: var(--night-train-bg-darker);
+  --background-tertiary: var(--night-train-bg-darker);
+  --background-base-low: var(--night-train-bg-dark);
+  --background-base-lower: var(--night-train-bg-darker);
+  --background-base-lowest: var(--night-train-bg-darker);
+  --background-surface-high: var(--night-train-bg-light);
+  --background-surface-higher: var(--night-train-bg-light);
+  --background-surface-highest: var(--night-train-sel);
+  --background-floating: var(--night-train-bg-dark);
+  --background-modifier-hover: rgba(232, 169, 91, 0.06);
+  --background-modifier-selected: rgba(232, 169, 91, 0.12);
+  --background-modifier-active: rgba(232, 169, 91, 0.16);
+  --background-mentioned: rgba(232, 169, 91, 0.10);
+  --background-mentioned-hover: rgba(232, 169, 91, 0.14);
+  --channeltextarea-background: var(--night-train-bg-light);
+  --modal-background: var(--night-train-bg);
+  --modal-footer-background: var(--night-train-bg-dark);
+  --chat-background-default: var(--night-train-bg);
+
+  --text-normal: var(--night-train-fg);
+  --text-default: var(--night-train-fg);
+  --text-muted: var(--night-train-muted);
+  --text-strong: var(--night-train-fg-bright);
+  --header-primary: var(--night-train-fg-bright);
+  --header-secondary: var(--night-train-muted);
+  --interactive-normal: #b7ad9b;
+  --interactive-hover: var(--night-train-fg);
+  --interactive-active: var(--night-train-fg-bright);
+  --interactive-muted: #353f63;
+  --channels-default: var(--night-train-muted);
+  --text-link: var(--night-train-lake);
+
+  --brand-500: var(--night-train-brass);
+  --brand-560: #dca95f;
+  --brand-600: #c99549;
+  --brand-experiment: var(--night-train-brass);
+  --brand-experiment-560: #dca95f;
+  --status-positive: var(--night-train-green);
+  --status-danger: var(--night-train-red);
+  --status-warning: #f4d595;
+  --info-positive-foreground: var(--night-train-green);
+  --info-danger-foreground: var(--night-train-red);
+  --border-subtle: #272b50;
+  --border-faint: #181b36;
+  --scrollbar-auto-thumb: #272b50;
+  --scrollbar-thin-thumb: #272b50;
+}

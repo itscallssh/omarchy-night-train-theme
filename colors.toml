@@ -1,0 +1,40 @@
+# Night Train: one overnight journey, from a mountain platform at dusk to the sea at sunrise.
+# Deep night-blue carriages, linen text and the brass of the reading lamp.
+mode = "dark"
+
+accent = "#f3c97a"
+selection = "#272b50"
+muted = "#8790ab"
+
+splash_accent = "#f3c97a"
+splash_foreground = "#f1e9da"
+
+background = "#10132a"
+dark_background = "#0b0d1f"
+darker_background = "#070816"
+lighter_background = "#181b36"
+
+foreground = "#e9e0cf"
+dark_foreground = "#b7ad9b"
+light_foreground = "#f1e9da"
+bright_foreground = "#fbf5ea"
+
+red = "#ea8579"
+yellow = "#f4d595"
+orange = "#eea06b"
+green = "#a7c79a"
+cyan = "#86ccd0"
+blue = "#91abe6"
+magenta = "#dba1c3"
+brown = "#a86f50"
+
+bright_red = "#f4a59a"
+bright_yellow = "#f9e4b4"
+bright_green = "#c4dcb7"
+bright_cyan = "#a9dfe1"
+bright_blue = "#b4c7ef"
+bright_magenta = "#ebc0d8"
+
+# One solid colour: lamp brass on the focused window, night glass on the rest.
+hyprland_active_border = "rgba(f3c97aff)"
+hyprland_inactive_border = "rgba(2a2e56aa)"
