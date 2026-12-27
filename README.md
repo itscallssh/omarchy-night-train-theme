@@ -2,7 +2,7 @@
 
 [![Night Train in motion](reel.webp)](night-train-reel.mp4)
 
-*The whole journey in 39 seconds. Click for the full-quality video.*
+*The whole journey in 28 seconds. Click for the full-quality video.*
 
 One overnight journey, told in six cinematic plates: the station lamps are lit at dusk, tea steams in a mahogany compartment, the train crosses a viaduct above the fog, dinner glows in the dining car and the moon rises over the lake.
 
