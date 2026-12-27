@@ -1,16 +1,14 @@
 # Night Train: design notes
 
 ## The story
-One overnight journey, told in eight plates, from a mountain platform at dusk to a small harbour town at sunrise.
+One overnight journey, told in six plates, from a mountain platform at dusk to the lake under the Milky Way.
 
 1. **The Platform**: alpenglow on the peaks, the station lamps just lit, steam from the engine.
 2. **The Compartment**: mahogany and velvet, a brass lamp, tea and a letter, the moonlit valley outside.
 3. **The Viaduct**: the train crosses a stone bridge above rivers of fog.
 4. **The Dining Car**: white tablecloths, rose lamps, one red rose.
-5. **The Snow Halt**: a tiny station in the snow, one lamp, smoke from the chimney.
-6. **The Berth**: a made bed, a book and spectacles, the full moon on a lake.
-7. **The Lake**: the lit carriages mirrored in still water under the Milky Way.
-8. **Arrival**: the sea turns peach and gold as the train curves into town.
+5. **The Berth**: a made bed, a book and spectacles, the full moon on a lake.
+6. **The Lake**: the lit carriages mirrored in still water under the Milky Way.
 
 ## Colour
 The interface is the night outside the window (deep blue carriage surfaces), the text is linen, never pure white, and the strong colour is the brass of the reading lamp. The rest is taken from the plates: velvet seats, window gold, the firebox, pine, the lake, the blue hour sky, the rose lamps of the dining car and the mahogany panels.
@@ -49,12 +47,10 @@ Border: one solid colour, Lamp Brass `#f3c97a` on the focused window, a quiet ni
 All text colours pass AA (4.5) on the background; Mahogany `brown` (4.40) is for decoration only.
 
 ## Motion
-Eight loops and three intros, 3840x2160 at 30 fps, H.264 bt709, seamless.
+Six loops and two intros, 3840x2160 at 30 fps, H.264 bt709, seamless.
 - The Platform: intro, dusk deepens and the station lamps and carriage windows come on one by one; loop, steam from the engine, flickering lamps, clouds drifting over the peaks.
 - The Compartment: the carriage rocks gently, the lamp breathes, tea steams, lights slide past the window and the village lights twinkle.
 - The Viaduct: intro, the windows light up along the train; loop, fog flows through the valley, smoke drifts, stars twinkle.
 - The Dining Car: the car rocks, rose lamps flicker, glasses glint, lights pass outside.
-- The Snow Halt: intro, the lamp, the cabin and the carriages light up; loop, snow in three depths, smoke from the chimney and the engine.
 - The Berth: moonlight glitters on the lake, the reading lamp breathes, the berth rocks.
 - The Lake: ripples in the water and the reflected windows, glints on the moon path, mist on the lake, stars.
-- Arrival: the sea ripples and sparkles, clouds drift, steam rises from the engine.
